@@ -1,0 +1,14 @@
+# Local data and patient-level predictions
+*.csv.gz
+*.pkl
+*.joblib
+Groupe3_Abelard*.csv
+predictions*.csv
+data/*
+!data/README.md
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
