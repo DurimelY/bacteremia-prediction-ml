@@ -1,3 +1,3 @@
 # Notebooks
 
-Add the original final Group 3 notebook here as `bacteremia_prediction_super_learner.ipynb` after confirming the team agrees to public sharing. It expects authorized training and test files in the working directory.
+The [Group 3 final notebook](bacteremia_prediction_super_learner.ipynb) contains the original code and aggregate saved outputs. Execution metadata was removed. Use authorized training/test files in the working directory. Team approval is needed before public sharing.

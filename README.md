@@ -48,7 +48,7 @@ The team presentation also describes a PyTorch MLP (128–64–32 hidden units, 
 
 ## Reproducibility
 Use Python 3 and install dependencies with `pip install -r requirements.txt`.
-The original notebook expects `bacteriemie.csv.gz` and optionally `bacteriemie_test.csv.gz` in its working directory. Run in an environment with these authorized files. The notebook and original slides are to be added after checking group sharing permissions.
+The original notebook expects `bacteriemie.csv.gz` and optionally `bacteriemie_test.csv.gz` in its working directory. Run in an environment with these authorized files. The [final notebook](notebooks/bacteremia_prediction_super_learner.ipynb) and its [Python script export](scripts/bacteremia_prediction.py) are available in this private repository. From the repository root, place authorized input files in the working directory and run `python scripts/bacteremia_prediction.py` to train and optionally predict. For inference with a saved model, run `python scripts/bacteremia_prediction.py bacteriemie_test.csv.gz`. Public sharing of group deliverables requires checking team permissions. The original slides are not included yet.
 
 See [aggregate results](results/README.md) and [learning resources](references/README.md).
 
